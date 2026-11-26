@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Assistant</title>
+</head>
+<body>
+    <h1>AI Interview Assistant</h1>
+
+    <label for="topic">Topic:</label>
+    <input type="text" id="topic" placeholder="e.g. Javascript closures">
+
+    <label for="difficulty">Difficulty:</label>
+    <select id="difficulty">
+        <option value="Easy">Easy</option>
+        <option value="Medium">Medium</option>
+        <option value="Hard">Hard</option>
+    </select>
+
+    <button id="generateBtn">Generate Questions</button>
+
+    <div id="message"></div>
+    <div id="questions"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
